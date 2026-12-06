@@ -1,0 +1,13 @@
+
+- This project is a personal portfolio website built with React, TypeScript, Vite, and Tailwind CSS.
+- Keep the existing project architecture and coding conventions.
+- Use reusable React components where appropriate.
+- Maintain English, Russian, and Kazakh language support.
+- Keep translations consistent across all supported languages.
+- Ensure the website remains responsive on desktop and mobile devices.
+- Use semantic HTML and accessible labels.
+- Do not introduce unnecessary dependencies.
+- Do not add fabricated personal information, achievements, or project claims.
+- Do not expose passwords, API keys, tokens, or other secrets.
+- Check the production build with `npm run build` after significant changes.
+- Preserve the existing visual design unless a change is requested.
